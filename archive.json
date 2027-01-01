@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "owner": "bjipppp",
+  "repository": "paper-pdfs-2027-01",
+  "files": {
+    "pdfs/2612.47935_slides.pdf": {
+      "bytes": 1359349,
+      "sha256": "2f777cd83924fa77facf04f403926d859848249a6367118c8e0c9e2ceb930afb"
+    },
+    "pdfs/2612.47935_slides.en.pdf": {
+      "bytes": 1096357,
+      "sha256": "61df2c2135618fbdead1c85a86bb3b74cc87156173726f2ef915ca70765a3214"
+    },
+    "pdfs/2612.51192_slides.pdf": {
+      "bytes": 1268851,
+      "sha256": "27847c749d3e78ed7e36f63bd15cba162b74da0ae388cf42c929cb89d9b64ff8"
+    },
+    "pdfs/2612.51192_slides.en.pdf": {
+      "bytes": 1080878,
+      "sha256": "092a7e330da5106a07630636d7f02736adb4d347606396c07222ef8d66699733"
+    }
+  }
+}
