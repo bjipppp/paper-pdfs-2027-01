@@ -18,6 +18,22 @@
     "pdfs/2612.51192_slides.en.pdf": {
       "bytes": 1080878,
       "sha256": "092a7e330da5106a07630636d7f02736adb4d347606396c07222ef8d66699733"
+    },
+    "pdfs/2612.36489_slides.pdf": {
+      "bytes": 831917,
+      "sha256": "6a0eeb4e3c183b8b65833a03d8fb89959ad088cf7de610a649ee0b392c212339"
+    },
+    "pdfs/2612.36489_slides.en.pdf": {
+      "bytes": 633507,
+      "sha256": "b9a68109d21b7666efc975cc8584317fca867d56ad2989af5a94987eb72e0280"
+    },
+    "pdfs/2612.51119_slides.pdf": {
+      "bytes": 1422865,
+      "sha256": "2fff8b98b124b1257e731e926bd3a08762aa3dd18573274dc95df37e7c400056"
+    },
+    "pdfs/2612.51119_slides.en.pdf": {
+      "bytes": 1168065,
+      "sha256": "cc1b8d142423d44d16d7c4e31e53f333136dd6948ee99fb9973c3347df088ac1"
     }
   }
 }
